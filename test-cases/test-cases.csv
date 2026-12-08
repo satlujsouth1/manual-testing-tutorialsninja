@@ -1,0 +1,15 @@
+TC ID,Scenario,Steps,Test data,Expected result,Actual result,Status
+TC-01,TS-01,1. Open site 2. My Account > Register 3. Fill all fields 4. Tick Privacy Policy 5. Click Continue,Name: Test User; Email: qa.test+01@gmail.com; Tel: 9876543210; Pwd: Test@123,"""Your Account Has Been Created!"" page shows; user is logged in",,Not run
+TC-02,TS-02,Repeat TC-01 with the same email,Email from TC-01,Warning: E-Mail Address is already registered; no account created,,Not run
+TC-03,TS-03,"Open Register, leave all fields empty, click Continue",None,Field-level error under each mandatory field; no account created,,Not run
+TC-04,TS-04,"Fill valid data, enter different Password and Confirm values, Continue",Pwd: Test@123; Confirm: Test@124,Error: password confirmation does not match,,Not run
+TC-05,TS-06,"Enter First Name of 33 characters, rest valid, Continue","33 x ""a""",Error: First Name must be between 1 and 32 characters,,Not run
+TC-06,TS-07,"My Account > Login, enter valid email and password, click Login",Account from TC-01,My Account page opens; header shows Logout option,,Not run
+TC-07,TS-08,Login with valid email and wrong password,Pwd: Wrong@123,Warning: No match for E-Mail Address and/or Password,,Not run
+TC-08,TS-11,"Log in, click Logout, press browser Back",Account from TC-01,Account pages do not show user data; user must log in again,,Not run
+TC-09,TS-12,"Type product name in search box, press Enter",iMac,"Search results list iMac with name, price and image",,Not run
+TC-10,TS-13,Search for a product that does not exist,xyz123,Message: There is no product that matches the search criteria,,Not run
+TC-11,TS-16,"Open product page, click Add to Cart, open Shopping Cart","MacBook, Qty 1",Success message shows; cart lists MacBook with correct unit price,,Not run
+TC-12,TS-17,"In cart, change quantity to 3, click Update","MacBook, Qty 3",Line total = 3 x unit price; cart totals update,,Not run
+TC-13,TS-18,"In cart, set quantity to -1, click Update",Qty -1,Quantity rejected or item removed; no negative total shown,,Not run
+TC-14,TS-21,"Add item, Checkout > Guest Checkout, fill billing details, accept Terms, Confirm Order",Valid guest details,"""Your order has been placed!"" page shows",,Not run

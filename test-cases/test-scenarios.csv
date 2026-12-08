@@ -1,0 +1,26 @@
+ID,Module,Scenario,Priority
+TS-01,Register,Register with all valid mandatory fields,High
+TS-02,Register,Register with an email that already exists,High
+TS-03,Register,Submit with mandatory fields empty,High
+TS-04,Register,Password and Confirm Password do not match,Medium
+TS-05,Register,Register without accepting the Privacy Policy,Medium
+TS-06,Register,"Field length limits (First Name 1-32, Telephone 3-32, Password 4-20 chars)",Medium
+TS-07,Login,Login with valid credentials,High
+TS-08,Login,Login with invalid email or wrong password,High
+TS-09,Login,Login with empty fields,Medium
+TS-10,Login,Forgotten Password link sends reset flow,Medium
+TS-11,Login,Logout and press browser Back button,High
+TS-12,Search,Search an existing product (e.g. iMac),High
+TS-13,Search,Search a non-existing product,Medium
+TS-14,Search,Search with empty keyword,Low
+TS-15,Search,Search in product descriptions checkbox and category filter,Low
+TS-16,Product / Cart,Add product to cart from product page,High
+TS-17,Product / Cart,Update quantity in cart; total recalculates,High
+TS-18,Product / Cart,"Enter quantity 0, negative or text",Medium
+TS-19,Product / Cart,Remove product from cart,Medium
+TS-20,Product / Cart,Add to Wish List and Compare,Low
+TS-21,Checkout,Guest checkout with valid details,High
+TS-22,Checkout,Registered user checkout using saved address,High
+TS-23,Checkout,Checkout with empty billing fields,Medium
+TS-24,Checkout,Checkout without accepting Terms and Conditions,Medium
+TS-25,Cross-browser,"Run TS-01, TS-07, TS-16, TS-21 on Chrome, Firefox, Edge and mobile view",Medium

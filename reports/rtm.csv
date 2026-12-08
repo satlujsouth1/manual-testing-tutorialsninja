@@ -1,0 +1,6 @@
+Requirement,Scenarios,Test cases,Bugs
+R1: User can create an account,TS-01 to TS-06,TC-01 to TC-05,
+R2: User can log in and out securely,TS-07 to TS-11,TC-06 to TC-08,
+R3: User can find products,TS-12 to TS-15,"TC-09, TC-10",
+R4: User can manage the cart,TS-16 to TS-20,TC-11 to TC-13,
+R5: User can place an order,TS-21 to TS-24,TC-14,
